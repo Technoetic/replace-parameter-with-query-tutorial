@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0e19">
+  <meta name="webapp-build" content="rpq-8768482b6a8f3b84">
+  <meta name="description" content="영화 예매로 배우는 마틴 파울러의 리팩터링. 상영 시각을 두 번 전달할 때 생기는 문제를 실험하고, 자바스크립트 코드와 퀴즈로 원리를 익히세요.">
+  <meta property="og:title" content="매개변수를 질의 함수로 바꾸기 | 리팩토링 극장">
+  <meta property="og:description" content="조조 영화 두 장이 왜 24,000원일까요? 예매 실험과 코드 비교로 배우는 Replace Parameter with Query">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:image" content="https://technoetic.github.io/replace-parameter-with-query-tutorial/assets/rpq-8768482b6a8f3b84/art/cinema.webp">
+  <meta property="og:image:alt" content="불빛이 켜진 밤의 영화관">
+  <title>매개변수를 질의 함수로 바꾸기 · 리팩토링 극장</title>
+  <link rel="icon" href="./assets/rpq-8768482b6a8f3b84/art/ticket.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/rpq-8768482b6a8f3b84/fonts/marquee.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/rpq-8768482b6a8f3b84/art/cinema.webp" as="image">
+  <link rel="stylesheet" href="./assets/rpq-8768482b6a8f3b84/css/main.css">
+  <script type="module" src="./assets/rpq-8768482b6a8f3b84/js/main.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">본문 바로가기</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="brand" href="./" data-route="lab"><img src="./assets/rpq-8768482b6a8f3b84/art/ticket.svg" alt="" width="36" height="36">리팩토링 극장</a>
+      <nav aria-label="튜토리얼">
+        <a href="./" data-route="lab"><span data-icon="screen"></span>요금 실험</a>
+        <a href="?view=code" data-route="code"><span data-icon="code"></span>코드 비교</a>
+        <a href="?view=quiz" data-route="quiz"><span data-icon="quiz"></span>연습 문제</a>
+      </nav>
+      <a href="?view=guide" class="guide-link" data-route="guide"><span data-icon="book"></span>개념 노트</a>
+    </div>
+  </header>
+  <aside class="update" role="status" hidden>새 버전이 준비됐습니다. 다음 화면으로 이동하면 적용됩니다.</aside>
+  <main id="main" tabindex="-1">
+    <div class="intro wrap">
+      <h1>매개변수를 질의 함수로 바꾸기</h1>
+      <p>요금 함수가 예매 정보에서 상영 시각을 직접 읽으면 호출할 때 시각을 따로 넘길 필요가 없습니다.</p>
+      <noscript>실험과 연습 문제를 이용하려면 자바스크립트를 켜 주세요.</noscript>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a href="https://refactoring.com/catalog/replaceParameterWithQuery.html" target="_blank" rel="noopener noreferrer">Martin Fowler · 원문 보기 <span data-icon="external"></span></a>
+    <a href="https://github.com/Technoetic/replace-parameter-with-query-tutorial" target="_blank" rel="noopener noreferrer">GitHub <span data-icon="external"></span></a>
+  </footer>
+</body>
+</html>
