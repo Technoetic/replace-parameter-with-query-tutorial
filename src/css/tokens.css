@@ -1,0 +1,38 @@
+@font-face {
+  font-family: Marquee;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../fonts/marquee.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/mono.woff2') format('woff2');
+}
+:root {
+  color-scheme: dark;
+  --bg: #090e1a;
+  --header: #0b101e;
+  --panel: #121b2e;
+  --inset: #0a1222;
+  --edge: #2a364e;
+  --soft: #364460;
+  --ink: #f4f6fd;
+  --copy: #c2cce0;
+  --muted: #a6b3ce;
+  --gold: #ffca63;
+  --mint: #67e4c4;
+  --blue: #8cbcff;
+  --red: #ff9b8c;
+  --paper: #fff0cb;
+  --dark-ink: #231f1d;
+  --sans: Marquee, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --mono: 'JetBrains Mono', Marquee, ui-monospace, monospace;
+  --wrap: 1136px;
+  --inset-x: clamp(20px, 5vw, 72px);
+  --round: 18px;
+  --pad: clamp(22px, 2vw, 30px);
+}

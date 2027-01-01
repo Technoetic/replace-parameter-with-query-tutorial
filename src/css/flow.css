@@ -1,0 +1,74 @@
+.segment { display: flex; background: var(--inset); border-radius: 10px; padding: 4px; gap: 4px; }
+.segment button { border-radius: 7px; font-size: 15px; padding: 6px 17px; min-height: 34px; color: var(--muted); }
+.segment button[aria-pressed=true] { color: #251b08; background: var(--gold); font-weight: 730; }
+.diagram {
+  display: flex; align-items: center; padding: 12px 0; min-height: 150px;
+  justify-content: space-between; margin-block: 7px; flex: 1;
+  background: radial-gradient(#36436388 .85px, transparent 1px) center / 14px 14px;
+  position: relative;
+}
+.endpoint {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 96px; width: clamp(96px, 8.3vw, 119px); border-radius: 12px; gap: 7px;
+  background: #182743; border: 1px solid #3d5882; color: #e4ebfb; font-size: 15px; font-weight: 620;
+}
+.caller .icon { width: 31px; height: 31px; color: var(--blue); stroke-width: 1.6; }
+.callee { background: #1e2440; border-color: #514b82; }
+.fx { font: italic 700 30px/1 Georgia, serif; color: #bda9ff; }
+.fx span { font-size: 23px; }
+.lines { flex: 1; display: grid; align-items: center; gap: 14px; margin-right: 4px; }
+.wire {
+  --wire: var(--mint); position: relative; display: grid; place-items: center;
+  color: var(--wire); font-family: var(--mono); font-size: 14px; min-height: 30px;
+}
+.wire.arg { --wire: var(--gold); }
+.wire::before {
+  content: ''; position: absolute; left: 0; width: 100%; height: 2px; top: calc(50% - 1px);
+  background-color: color-mix(in srgb, var(--wire) 54%, var(--panel));
+  background-image: linear-gradient(90deg, transparent, var(--wire) 76%, transparent);
+  background-size: 38px 100%; background-repeat: no-repeat; animation: moving 2s linear 2;
+}
+.wire::after {
+  content: ''; position: absolute; top: calc(50% - 5px); right: -1px;
+  border: 5px solid transparent; border-right: none; border-left: 8px solid var(--wire);
+}
+.wire span {
+  position: relative; background: #112e31; border: 1px solid #2b645e; font-weight: 400;
+  padding: 3px 11px; border-radius: 6px; white-space: nowrap;
+}
+.object span { text-align: center; }
+.object small { display: block; font-size: 12px; line-height: 1.45; color: #b9e5de; }
+.arg span { background: #302a24; border-color: #765837; }
+[data-mode="after"] .arg { display: none; }
+[data-mode="after"] .object, [data-error="true"] .arg { animation: arrive .36s ease-out both; }
+[data-mode="after"] .callee { border-color: #328372; background: #142f35; }
+[data-mode="after"] .fx { color: var(--mint); }
+[data-error="true"] .wire.arg { --wire: var(--red); }
+[data-error="true"] .arg span { background: #3d232e; border-color: #91454f; }
+@keyframes moving { from { background-position: -38px; } to { background-position: calc(100% + 38px); } }
+@keyframes arrive { from { transform: translateY(-5px); } to { transform: none; } }
+.console {
+  align-items: center; border: 1px solid #26344e; background: var(--inset);
+  padding: 14px 18px; min-height: 56px; border-radius: 10px; font-size: 15px;
+}
+.console code { color: #f1f3ff; }
+.console code span { color: var(--mint); }
+.console em { color: var(--gold); font-style: normal; }
+.result { display: flex; align-items: center; font-size: 18px; font-weight: 700; gap: 10px; white-space: nowrap; }
+.result .icon { color: var(--muted); width: 18px; }
+[data-error="true"] .result, [data-error="true"] .console em { color: var(--red); }
+[data-mode="after"] .result { color: var(--mint); }
+.explain { margin-top: 19px; min-height: 48px; gap: 16px; }
+.explain p { color: var(--copy); font-size: 15px; line-height: 1.55; text-wrap: pretty; }
+.explain code { font-size: .92em; }
+.experiment {
+  border-radius: 8px; min-height: 40px; white-space: nowrap; padding: 7px 13px;
+  background: #1c273d; border: 1px solid #3c4a64; color: #e2e8f5; font-size: 14px; gap: 7px;
+}
+.experiment:hover { background: #263550; }
+.experiment .icon { width: 16px; height: 16px; color: var(--gold); }
+.lab-foot, .lesson-foot { margin-top: 25px; }
+.lab-foot p { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 15px; font-weight: 470; }
+.lab-foot b { font-weight: 620; color: var(--copy); }
+.lab-foot i { display: inline-block; width: 1px; height: 12px; background: var(--soft); margin: 0 13px; vertical-align: middle; }
+.lab-foot .icon { width: 18px; }
